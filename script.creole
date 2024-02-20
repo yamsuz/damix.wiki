@@ -1,0 +1,120 @@
+** Les scripts **
+
+
+Un certain nombre de script sont disponible afin d'effectuer des actions automatiquement
+
+En exécutant le script suivant : 
+```
+php damix\script\damix.php -h
+```
+
+
+
+=== Création d'une application ===
+
+```
+php damix\script\damix.php -a [application] -e appcreate
+```
+
+=== Suppression d'une application ===
+```
+php damix\script\damix.php -a [application] -e appdelete
+```
+
+=== Activation de l'auth et autorisation ===
+```
+php damix\script\damix.php -a [application] -e activateauth -d db
+```
+
+le paramètre "d" correspond au [[driver|auth-presentation]].
+
+=== Création d'un module ===
+```
+php damix\script\damix.php -a [application] -e modulecreate -m [nomModule]
+```
+
+=== Création d'un controller ===
+```
+php damix\script\damix.php -a [application] -e controllercreate -m [nomModule] -c [nomController]
+```
+
+=== Création d'une zone ===
+```
+php damix\script\damix.php -a [application] -e zonecreate -m [nomModule] -c [nomZone]
+```
+
+=== Création d'un template ===
+```
+php damix\script\damix.php -a [application] -e templatecreate -m [nomModule] -c [nomZone]
+```
+
+=== Création d'une page ===
+La page regroupe le controller, la zone et le tempalte
+```
+php damix\script\damix.php -a [application] -e pagecreate-m [nomModule] -c [nom]
+```
+
+=== Vider le cache (sauf la structure) ===
+```
+php damix\script\damix.php -a [application] -e cacheclear
+```
+
+=== Vider tout le cache ===
+```
+php damix\script\damix.php -a [application] -e cacheclearall
+```
+
+=== Bdd : Création des tables ===
+Ce script permet de créer toutes les tables.
+Si la table existe, alors aucune action n'est réalisé
+```
+php damix\script\damix.php -a [application] -e bddtablecreate
+```
+
+=== Bdd : Création / Mise à jour des procédures stockées ===
+Ce script permet de créer toutes les procédures stockées.
+Une suppression est d'abord réalisée avant la création
+```
+php damix\script\damix.php -a [application] -e bddstoredcreate
+```
+
+=== Bdd : Mise à jour des tables ===
+Ce script permet de mettre à jour les tables.
+```
+php damix\script\damix.php -a [application] -e bddtablealter
+```
+
+=== Bdd : Création index / foreign key des tables ===
+Ce script permet de créer les index et les foreign key
+```
+php damix\script\damix.php -a [application] -e bddtableindex
+```
+
+=== Bdd : Upgrade ===
+Ce script permet de faire un upgrade de la bdd.
+Les actions sont 
+  * La création des tables
+  * La mise à jour de tables
+  * La création des index / FK
+  * La création des procédures stockées, triggers
+```
+php damix\script\damix.php -a [application] -e bddupgrade
+```
+
+=== Acl: Update===
+Ce script permet de mettre à jour les droits dans la base de données / fichier en fonction du driver.
+
+```
+php damix\script\damix.php -a [application] -e aclupdate
+```
+
+=== Bdd : Discover ===
+Ce script permet de découvrir la base de donnée et de créer un ensemble d'élément dans votre application:
+  * Les torm
+  * Les classes
+  * Les locales
+  * Les triggers
+  * les defines des orm
+```
+php damix\script\damix.php -a [application] -e ormdiscover -m [module]
+```
