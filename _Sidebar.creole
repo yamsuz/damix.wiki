@@ -2,3 +2,8 @@
 
   * [[Présentation|Home]]
 
+
+** Fondamentaux **
+  * [[La configuration|Configuration|]]
+  * [[Les scripts|script|]]
+
