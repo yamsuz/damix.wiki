@@ -5,12 +5,12 @@ L'Orm est une bibliothèque vous permettant d'interagir avec les bases de donné
 L'orm utilise des drivers afin de générer les requêtes SQL en fonction des bases de données.
 
 Voici la liste des drivers existants : 
-  * [[:damix:version-1.0:composants:orm:drivers:mariadb|Mariadb]]
+  * [[Mariadb|composants-orm-drivers-mariadb]]
 
 
 Le moteur de l'orm vous permet : 
-  * [[:damix:version-1.0:composants:orm:object|Gestion des requêtes via les objets]]
-  * [[:damix:version-1.0:composants:orm:xml|Gestion des requêtes via les fichiers XML]]
+  * [[Gestion des requêtes via les objets|composants-orm-object]]
+  * [[Gestion des requêtes via les fichiers XML|composants-orm-xml]]
 
 
 Nous vous conseillons de définir votre structure de base de données avec les fichiers XML. Cela vous permettra d'utiliser la complétion des requêtes.
