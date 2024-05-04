@@ -1,0 +1,13 @@
+Les réponses Text
+
+Cette réponse vous permet de renvoyer du text non formaté.
+
+
+```
+public function text()
+{
+	$rep = $this->getResponse('text');
+	$rep->content = 'ceci est du text';	
+	return $rep;
+}
+```
