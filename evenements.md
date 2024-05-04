@@ -1,5 +1,3 @@
-[[damix:presentation|Guide du développeur Damix]]
-
 ** Les événements **
 
   * Utilisation des événements
