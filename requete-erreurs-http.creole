@@ -1,0 +1,10 @@
+[[damix:presentation|Guide du développeur Damix]]
+
+** Les erreurs sur Damix **
+
+Afin de générer une erreur HTTP, il vous suffit de générer une erreur de type **\damix\core\exception\HttpException**
+
+Par exemple : 
+```
+throw new \damix\core\exception\HttpException( 'Not Found', 404 );
+```
