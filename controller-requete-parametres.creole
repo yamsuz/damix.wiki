@@ -1,0 +1,8 @@
+====== Récupérer les paramètres de la requête ======
+
+Afin de récupérer l'ensemble des paramètres, il suffit d'accéder à l'objet de la requête disponible dans les contrôleurs et d'appeler les méthodes correspondantes à votre souhait :
+  * Chaîne de caractères : $this->request->getParamString( "maVariable", "ValeurParDefaut" )
+  * Entier : $this->request->getParamInt( "maVariable", 0 )
+  * Décimal : $this->request->getParamFloat( "maVariable", 0.00 )
+  * Booléen : $this->request->getParamFloat( "maVariable", true )
+  * Date - Heure : $this->request->getParamDate( "maVariable", \damix\engines\tools\xDate::now() )
