@@ -30,6 +30,7 @@
        * [[Gestion des ordres|composants-orm-object-ordres]]
    * [[L'authentification|composants-url]]
    * [[Les datatables|composants-datatable]]
+       * [[La configuration|composants-datatable-configuration]]
    * [[Les iconfonts|composants-url]]
    * [[Le moteur d'url|composants-iconfont]]
    * [[Les Zones|composants-zones]]
