@@ -22,7 +22,7 @@ Exemple :
 
 Voici la correspondance coté BDD
 
-^ Datatype     ^ SQL       ^ XML / tORM   ^
+
 * \damix\engines\orm\request\structure\OrmDataType::ORM_STRING | VARCHAR | string |
 * \damix\engines\orm\request\structure\OrmDataType::ORM_CHAR | CHAR | char|
 * \damix\engines\orm\request\structure\OrmDataType::ORM_INT | INT | int |
