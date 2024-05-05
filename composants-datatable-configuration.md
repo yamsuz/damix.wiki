@@ -106,7 +106,7 @@ La balise ''ormorders'' vous permet de définir l'ordre d'affichage des données
 ```
 
 
-L'attribut ''ref'' vous permet de faire référence à un champ de l'orm. Pour cela, devez mettre [[:damix:version-1.0:composants:orm:selecteur|le sélecteur]] du champ de l'orm.
+L'attribut ''ref'' vous permet de faire référence à un champ de l'orm. Pour cela, devez mettre [lLe sélecteur|composants-orm-selecteur]] du champ de l'orm.
 
 Vous pouvez également surcharger tous les attributs en fonction de la configuration que vous souhaitez.
 
