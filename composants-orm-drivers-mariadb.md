@@ -1,7 +1,7 @@
 ** ORM - Drivers MariaDB **
 
 
-MariaDB est une base de données relationnelles [[https://mariadb.org/|MariaDB Foundation]].
+MariaDB est une base de données relationnelles [MariaDB Foundation](https://mariadb.org).
 
 
 ### Configuration
