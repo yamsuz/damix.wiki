@@ -40,5 +40,5 @@ $schema->addTable( $table1 );
 ```
 
 
-**La création de la table ne prend pas en charge les index, les foreign key.**
+La création de la table ne prend pas en charge les index, les foreign key.
 
