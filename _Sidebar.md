@@ -1,25 +1,27 @@
-** Introduction **
+## Introduction 
 
   * [[Présentation|Home]]
 
 
-** Fondamentaux **
+## Fondamentaux 
   * [[La configuration|Configuration|]]
   * [[Les scripts|script|]]
 
-** Développement d'un module **
+## Développement d'un module
    * [[Classes métiers|controller-classes]]
    * [[Type de réponses|controller-reponses]]
    * [[Paramètres HTTP|controller-requete-parametres]]
    * [[Erreurs HTTP|requete-erreurs-http]]
 
-** Composants de damix **
+## Composants de damix
    * [[Le moteur de template|composants-template]]
    * [[Le moteur d'url|composants-url]]
    * [[Les locales|composants-locales]]
    * [[Les événements|evenements]]
    * [[Les bases de données|composants-database]]
    * [[L'O.R.M.|composants-orm]]
+     * [[Configuration XML|composants-orm-xml]]
+     * [[Objets|composants-orm-object]]
    * [[L'authentification|composants-url]]
    * [[Les datatables|composants-datatable]]
    * [[Les iconfonts|composants-url]]
@@ -27,11 +29,11 @@
    * [[Les Zones|composants-zones]]
 
 
-** Développement avancé **
+## Développement avancé
    * [[Les plugins de coordination|plugins-coordination]]
    * [[Les plugins de template|plugins-template]]
 
-** Aide au développement **
+## Aide au développement
    * [[Les dates|tools-date]]
    * [[Les logs|plugins-logs]]
    * [[Les fichiers xml|plugins-xml]]
