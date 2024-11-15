@@ -1,4 +1,4 @@
-** Présentation **
+**Présentation**
 
 Damix est un framework Php, léger, rapide, performant.
 
