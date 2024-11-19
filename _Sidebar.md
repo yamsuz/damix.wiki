@@ -1,12 +1,12 @@
 ## Introduction 
 
-  * [[Présentation|Home]]
+  * [[Presentation|Home]]
 
 
-## Fondamentaux 
-  * [[Mise en route|Fundamentals Get Starting|]]
-  * [[La configuration|Configuration|]]
-  * [[Les scripts|script|]]
+## Fundamentals
+  * [[Get Starting|Fundamentals Get Starting|]]
+  * [[Setting|Setting|]]
+  * [[Scripts|script|]]
 
 ## Développement d'un module
    * [[Classes métiers|controller-classes]]
