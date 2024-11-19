@@ -4,7 +4,7 @@
 
 
 ## Fondamentaux 
-  * [[Mise en route|Mise En Route|]]
+  * [[Mise en route|Fundamentals Get Starting|]]
   * [[La configuration|Configuration|]]
   * [[Les scripts|script|]]
 
