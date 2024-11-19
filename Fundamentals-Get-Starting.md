@@ -1,22 +1,33 @@
 ****Get Starting****
 
-**Prérequis**
-Vous devez installer un serveur Web comme Apache, Nginx, IIS etc ...
+**Prerequisites**
+You need to install a web server like Apache, Nginx, ISS, etc and Php 8.2 minimum.
 
-Le framework fonctionnant sur Php8.2 minimum.
 
-**Mon Hello World**
+**My Hello World**
 
-Télécharger le framework et déployez le dans le dossier de votre choix que nous nommerons RACINE.
+Download the framework and deploy it in the folder of your choice, we name it ROOT
 
-Php doit être accessible depuis votre dossier RACINE, n'oubliez pas de mettre en variable d'environnement.
+Php need to acess from your folder ROOT, don't forget your environnement variable.
 
-En mode console (Windows, Linux), positionnez vous dans votre dossier RACINE et lancer la commande 
+In console mode (Windows, Linux), open your folder ROOT and run the script : 
+
 ```
-php damix\script\damix.php -a monhelloworld -e appcreate
+php damix\script\damix.php -a myhelloworld -e appcreate
 ```
 
-Cette action va créer une application dans RACINE\apps\monhelloworld.
+This action will create an application in ROOT\apps\myhelloworld.
 
-Vous pouvez configurer votre serveur Web afin que le DocumentRoot pointe sur votre dossier RACINE\apps\monhelloworld\www
+You need setting your web server in order the DocumentRoot is your folder ROOT\apps\myhelloworld\www
+
+For exemple, a setting for apache
+```
+Alias /myhelloworld "ROOT\apps\myhelloworld\www"
+<Directory "ROOT\apps\myhelloworld\www">
+  Options +Indexes +FollowSymLinks +MultiViews
+  AllowOverride all
+  Require local
+</Directory>
+
+```
 
