@@ -1,4 +1,4 @@
-****Mise en route****
+****Get Starting****
 
 **Prérequis**
 Vous devez installer un serveur Web comme Apache, Nginx, IIS etc ...
