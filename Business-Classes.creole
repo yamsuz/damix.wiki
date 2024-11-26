@@ -1,0 +1,46 @@
+**Business Classes **
+
+Business classes are classes that you can use at your discretion.
+The location can be found in the "classes" folder of your module.
+
+The file must be named: "[ClassName].class.php"
+
+
+For example:
+maClasse.class.php
+
+```
+declare(strict_types=1);
+
+namespace monAppli\monModule;
+
+class maClasse
+{
+
+}
+```
+
+To use your class, you can proceed in the following ways:
+
+  * Using a singleton
+```
+$clstiers = \damix\core\classes\Classe::get( 'monModule~maClasse' );
+```
+
+  * Instantiating a new object
+```
+$clstiers = \damix\core\classes\Classe::create( 'monModule~maClasse' );
+```
+
+  * Including the class
+
+In some cases, it may be useful to include the class without instantiating it.
+The inc function allows you to include the class and returns the selector object.
+
+```
+public static function inc( string $selector ) : ClasseSelector
+```
+ 
+```
+$selector = \damix\core\classes\Classe::inc( 'monModule~maClasse' );
+```
