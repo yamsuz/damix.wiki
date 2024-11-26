@@ -9,7 +9,7 @@
   * [[Scripts|script|]]
 
 ## Développement d'un module
-   * [[Classes métiers|controller-classes]]
+   * [[Classes métiers|controller-class]]
    * [[Type de réponses|controller-reponses]]
    * [[Paramètres HTTP|controller-requete-parametres]]
    * [[Erreurs HTTP|requete-erreurs-http]]
