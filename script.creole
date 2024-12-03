@@ -38,11 +38,6 @@ php damix\script\damix.php -a [application] -e modulecreate -m [nomModule]
 php damix\script\damix.php -a [application] -e controllercreate -m [nomModule] -c [nomController]
 ```
 
-=== Création d'un controller ===
-```
-php damix\script\damix.php -a [application] -e controllercreate -m [nomModule] -c [nomController]
-```
-
 === Création d'une zone ===
 ```
 php damix\script\damix.php -a [application] -e zonecreate -m [nomModule] -c [nomZone]
