@@ -38,6 +38,11 @@ php damix\script\damix.php -a [application] -e modulecreate -m [nomModule]
 php damix\script\damix.php -a [application] -e controllercreate -m [nomModule] -c [nomController]
 ```
 
+=== Création d'un controller ===
+```
+php damix\script\damix.php -a [application] -e controllercreate -m [nomModule] -c [nomController]
+```
+
 === Création d'une zone ===
 ```
 php damix\script\damix.php -a [application] -e zonecreate -m [nomModule] -c [nomZone]
@@ -48,10 +53,10 @@ php damix\script\damix.php -a [application] -e zonecreate -m [nomModule] -c [nom
 php damix\script\damix.php -a [application] -e templatecreate -m [nomModule] -c [nomZone]
 ```
 
-=== Création d'une page ===
-La page regroupe le controller, la zone et le tempalte
+=== Création d'une classe ===
+Création d'une classe métier
 ```
-php damix\script\damix.php -a [application] -e pagecreate-m [nomModule] -c [nom]
+php damix\script\damix.php -a [application] -e classcreate -m [nomModule] -c [nomClasse]
 ```
 
 === Vider le cache (sauf la structure) ===
