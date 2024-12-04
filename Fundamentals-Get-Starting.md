@@ -23,7 +23,7 @@ You need setting your web server in order the DocumentRoot is your folder ROOT\a
 
 For exemple, a setting for apache
 ```
-Alias /myhelloworld "ROOT\apps\myhelloworld\www"
+Alias /damix "ROOT\apps\myhelloworld\www"
 <Directory "ROOT\apps\myhelloworld\www">
   Options +Indexes +FollowSymLinks +MultiViews
   AllowOverride all
