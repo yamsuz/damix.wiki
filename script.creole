@@ -108,6 +108,14 @@ Ce script permet de mettre à jour les droits dans la base de données / fichier
 php damix\script\damix.php -a [application] -e aclupdate
 ```
 
+
+=== Acl: Useradd===
+Ce script permet de mettre à jour les droits dans la base de données / fichier en fonction du driver.
+
+```
+php damix\script\damix.php -a [application] -e useradd
+```
+
 === Bdd : Discover ===
 Ce script permet de découvrir la base de donnée et de créer un ensemble d'élément dans votre application:
   * Les torm
