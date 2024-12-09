@@ -76,6 +76,10 @@ Par exemple :
 </defines>
 ```
 
+Cela vous permettra d'utiliser les Orm (torm, sorm) en utilisant uniquement le sélecteur, dans notre exemple FILM.
+
+Le sélecteur dans les fichiers Orm (torm, sorm) doit être entouré par des accolades par exemple : {FILM}
+
 ## Options
 Les options vous permettent de rajouter des fonctions en fonction de votre base de données. Dans le cas d'une option sur toutes les bases de données, vous pouvez spécifier comme driver : "*"
 
