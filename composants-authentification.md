@@ -1,10 +1,12 @@
 **L'authentification
 
-#Configuration
+# Activation
 
-## Driver DB
+Un script d'activation est disponible [[Activation de l'auth et autorisation|]].
 
-Vous devez rajouter 5 tables, pour cela vous rajouter les ormdefines
+Ce script permet de manière automatique de 
+
+* rajouter les ormdefines
 
 ```
   <define name="ORM_USERS" value="auth~tormusers" class=""/>
@@ -14,4 +16,14 @@ Vous devez rajouter 5 tables, pour cela vous rajouter les ormdefines
   <define name="ORM_USERS_GROUPS" value="auth~tormaclusersgroups" class=""/>
 ```
 
+* configurer le fichier default.cfg.xml avec la sectiuon auth et acl
+
 N'oubliez pas de jouer votre script de [[création des tables|script|]]
+
+
+# Ajout d'un utilisateur
+
+## script
+Vous pouvez ajouter un utilisateur depuis les scripts [[Acl: Useradd|script|]]
+
+## code
