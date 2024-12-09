@@ -1,4 +1,4 @@
-** ORM - Modélisation du schéma
+**ORM - Modélisation du schéma**
 
 
 Une méthode statique vous permet de récupérer l'objet héritant de FactoryBase à partir d'un sélecteur ''SORM'' ou ''TORM'' :
@@ -13,7 +13,7 @@ Deux types de fichier vous permettront de gérer votre base.
   * Sorm : Fichier intégrant les requêtes SQL de type SELECT
 
 
-===== torm =====
+# torm
 
 Les "torm" sont des fichiers XML permettant de représenter la structure d'une table.
 
@@ -57,11 +57,11 @@ Exemple :
 </orm>
 ```
 
-=== Options ===
+## Options
 Les options vous permettent de rajouter des fonctions en fonction de votre base de données. Dans le cas d'une option sur toutes les bases de données, vous pouvez spécifier comme driver : "*"
 
 
-===== sorm =====
+# SORM
 
 Les "sorm" sont des fichiers XML permettant de représenter les requêtes SQL de type SELECT.
 
@@ -148,9 +148,9 @@ Par exemple
 </compiler>
 ```
 
-===== Les objets =====
+## Les objets
 
-==== OrmBaseFactory ====
+### OrmBaseFactory
 
 Chaque objet renvoyé par la fonction  get permet de renvoyer un FactoryBase
 
@@ -160,133 +160,133 @@ $orm = \damix\engines\orm\Orm::get('[votreModule]~[monfichier]' );
 
 Voici la liste des fonctions disponibles 
 
-=== getConditions ===
+### getConditions
 
 ```
 public function getConditions( string $method ) : \damix\engines\orm\conditions\OrmConditions
 ```
 
-=== getConditionsClear===
+### getConditionsClear
 
 ```
 public function getConditionsClear( string $method ) : \damix\engines\orm\conditions\OrmConditions
 ```
 
-=== getGroups ===
+### getGroups
 
 ```
 public function getGroups( string $method ) : \damix\engines\orm\request\structure\OrmGroups
 ```
 
-=== getOrders ===
+### getOrders
 
 ```
 public function getOrders( string $method ) : \damix\engines\orm\request\structure\OrmOrders
 ```
 
-=== getLimits ===
+### getLimits
 
 ```
 public function getLimits( string $method ) : \damix\engines\orm\request\structure\OrmLimits
 ```
 
-=== insert ===
+### insert
 
 ```
 public function insert( \damix\engines\orm\OrmBaseRecord $record, bool $ignore = true ) : int
 ```
 
-=== update ===
+### update
 
 ```
 public function update( \damix\engines\orm\OrmBaseRecord $record ) : int
 ```
 
-=== delete ===
+### delete
 
 ```
 public function delete( mixed $pk = null ) : int
 ```
 
-=== createTable ===
+### createTable
 
 ```
 public function createTable(bool $ignore) : bool
 ```
 
-=== dropTable ===
+### dropTable
 
 ```
 public function dropTable() : bool
 ```
 
-=== createRecord ===
+### createRecord
 
 ```
 public function createRecord():\damix\engines\orm\OrmBaseRecord;
 ```
 
 
-=== select ===
+### select
 ```
 public function select():?\damix\engines\databases\DbResultSet
 ```
 
-=== get ===
+### get
 ```
 public function get($id):\damix\engines\orm\OrmBaseRecord
 ```
 
-==== OrmBaseProperties ====
+## OrmBaseProperties
 
 
 
-=== load ===
+### load
 ```
 public function load( mixed $id ) : void
 ```
 
-=== loadrecord ===
+### loadrecord
 ```
 public function loadrecord( $record, string $prefix = '' ) : void
 ```
 
-=== save ===
+### save
 ```
 public function save() : bool
 ```
 
-=== delete ===
+### delete
 ```
 public function delete( mixed $id ) : bool
 ```
 
-=== deletein ===
+### deletein
 ```
 public function deletein( array $pk ) : bool
 ```
 
-=== clear ===
+### clear
 ```
 public function clear() : void
 ```
 
-=== setArrayFormat ===
+### setArrayFormat
 ```
 public function setArrayFormat( array $params ) : void
 ```
 
-=== getFormatArray ===
+### getFormatArray
 ```
 public function getFormatArray() : array
 ```
 
-=== getFormatObject ===
+### getFormatObject
 ```
 public function getFormatObject()
 ```
 
-==== OrmBaseStructure ====
+## OrmBaseStructure
 
 ```
 $orm = \damix\engines\orm\Orm::getStructure('[votreModule]~[monfichier]' );
