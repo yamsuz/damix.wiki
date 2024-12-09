@@ -2,7 +2,7 @@
 
 # Activation
 
-Un script d'activation est disponible [[Activation de l'auth et autorisation|]].
+Un script d'activation est disponible [[Activation de l'auth et autorisation|script]].
 
 Ce script permet de manière automatique de 
 
