@@ -28,12 +28,12 @@ Exemple :
 <orm>
 <table name="film" realname="film">
 		<record>
-			<property name="idfilm" realname="idfilm" datatype="long" format="string" locale="video~lclorm.tormfilm.idfilm" default="NULL" unsigned="true" autoincrement="true"/>
-			<property name="titre" realname="titre" datatype="string" size="255" null="true" locale="video~lclorm.tormfilm.titre" default="NULL" unsigned="false"/>
+			<property name="idfilm" realname="idfilm" datatype="bigint" format="string" locale="video~lclorm.tormfilm.idfilm" default="NULL" unsigned="true" autoincrement="true"/>
+			<property name="titre" realname="titre" datatype="varchar" size="255" null="true" locale="video~lclorm.tormfilm.titre" default="NULL" unsigned="false"/>
 			<property name="annee" realname="annee" datatype="int" format="string" null="true" locale="video~lclorm.tormfilm.annee" default="NULL" unsigned="true"/>
 			<property name="duree" realname="duree" datatype="time" null="true" locale="video~lclorm.tormfilm.duree" default="NULL" unsigned="true"/>
 			<property name="resume" realname="resume" datatype="text" null="true" locale="video~lclorm.tormfilm.resume" default="NULL" unsigned="true"/>
-			<property name="idgenre" realname="idgenre" datatype="long" format="string" null="true" locale="video~lclorm.tormgenre.idgenre" default="NULL" combo="GENRE" unsigned="true"/>
+			<property name="idgenre" realname="idgenre" datatype="bigint" format="string" null="true" locale="video~lclorm.tormgenre.idgenre" default="NULL" combo="GENRE" unsigned="true"/>
 			<property name="sortiesalle" realname="sortiesalle" datatype="bool" null="true" locale="video~lclorm.tormfilm.sortiesalle" default="NULL"/>
 			<property name="sortiedate" realname="sortiedate" datatype="date" null="true" locale="video~lclorm.tormfilm.sortiedate" default="NULL"/>
 			<property name="interdit" realname="interdit" datatype="enum" enumerate="douze;seize;dixhuit" null="true" locale="video~lclorm.tormfilm.interdit" default="NULL" unsigned="false"/>
@@ -57,9 +57,30 @@ Exemple :
 </orm>
 ```
 
+## Defines
+Chaque fichier torm doit être enregistré dans le fichier ormdefine : configuration/ormdefines/ormdefines.xml.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<defines>
+    <define name="[MonSelector]" value="[monModule]~[monfichier]" class="[votreModule]~[maClasseMetier]"/>
+</defines>
+```
+
+Par exemple : 
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<defines>
+    <define name="FILM" value="video~tormfilm" class="video~clsfilm"/>
+</defines>
+```
+
 ## Options
 Les options vous permettent de rajouter des fonctions en fonction de votre base de données. Dans le cas d'une option sur toutes les bases de données, vous pouvez spécifier comme driver : "*"
 
+## Création des tables automatiquement
+Un script existe : [[Bdd : Création des tables|script|]]
 
 # SORM
 
