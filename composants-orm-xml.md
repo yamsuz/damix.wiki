@@ -13,7 +13,7 @@ Deux types de fichier vous permettront de gérer votre base.
   * Sorm : Fichier intégrant les requêtes SQL de type SELECT
 
 
-# torm
+# TORM
 
 Les "torm" sont des fichiers XML permettant de représenter la structure d'une table.
 
