@@ -27,3 +27,8 @@ N'oubliez pas de jouer votre script de [[création des tables|script|]]
 Vous pouvez ajouter un utilisateur depuis les scripts [[Acl: Useradd|script|]]
 
 ## code
+
+```
+$auth = \damix\engines\authentificate\Auth::get();
+$auth->userNew('monLogin', 'monPassword');
+```
