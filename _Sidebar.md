@@ -29,7 +29,7 @@
        * [[Insertion des données|composants-orm-object-insert]]
        * [[Gestion des conditions|composants-orm-object-conditions]]
        * [[Gestion des ordres|composants-orm-object-ordres]]
-   * [[L'authentification|composants-url]]
+   * [[L'authentification|composants-authentification]]
    * [[Les datatables|composants-datatable]]
        * [[La configuration|composants-datatable-configuration]]
    * [[Les iconfonts|composants-url]]
