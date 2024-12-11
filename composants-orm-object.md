@@ -41,6 +41,22 @@ Vous pouvez trouver plus d'information sur les [[Conditions|composants-orm-objec
 public function getGroups( string $method ) : \damix\engines\orm\request\structure\OrmGroups
 ```
 
+Vous pouvez rajouter des groupes lors de l'exécution. 
+Attention les groupes ajoutés viennent compléter les groupes de la déclaration du sorm.
+
+Par exemple 
+
+```
+$groups = $orm->getGroups('selectgroup');
+$groups->clear();
+		
+$group = new \damix\engines\orm\request\structure\OrmGroup();
+$group->setColumnField('{FILM}:idgenre', 'film', 'idgenre');
+$groups->add($group);
+``` 
+
+
+
 ### getOrders
 
 ```
