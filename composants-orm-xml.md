@@ -169,6 +169,23 @@ Par exemple
 			</joins>
 		</method>
 		
+		<method type="select" name="selectgroup">
+			<display>
+				<property ref="{FILM}:idgenre"/>
+				
+				<function name="min" alias="film_annee">
+					<property ref="{FILM}:annee"/>
+				</function>
+			</display>
+			<joins>
+				<join type="from" ref="{FILM}"/>
+				
+			</joins>
+			<groupby>
+				<property ref="{FILM}:idgenre"/>
+			</groupby>
+		</method>
+		
 	</factory>
 </compiler>
 ```
