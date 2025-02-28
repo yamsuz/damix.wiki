@@ -2,7 +2,7 @@
 
 
 # Date
-
+Permet de convertir une propriété en date
 ```
 <function name="date" ref="{FILM}:date">
     <property ref="{FILM}:date"/>
