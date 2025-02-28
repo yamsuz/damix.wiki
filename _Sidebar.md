@@ -22,6 +22,7 @@
    * [[Les bases de données|composants-database]]
    * [[L'O.R.M.|composants-orm]]
      * [[Configuration XML|composants-orm-xml]]
+       * [[Fonctions date|composants-orm-xml-fonctions-date]]
      * [[Objets|composants-orm-object]]
        * [[Création d'une table|composants-orm-object-create]]
        * [[Modification d'une table|composants-orm-object-alter]]
