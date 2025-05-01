@@ -23,3 +23,14 @@ Permet de formater une date
     <raw value="Y-m-d"/>
 </function>
 ```
+
+
+# Extract
+Permet de formater une date
+
+```
+<function name="extract" ref="{FILM}:date">
+    <property ref="{FILM}:date"/>
+    <raw value="month"/>
+</function>
+```
