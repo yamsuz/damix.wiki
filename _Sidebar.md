@@ -34,7 +34,7 @@
    * [[Les datatables|composants-datatable]]
        * [[La configuration|composants-datatable-configuration]]
    * [[Les iconfonts|composants-url]]
-   * [[Le moteur d'url|composants-iconfont]]
+   * [[Les iconfont|composants-iconfont]]
    * [[Les Zones|composants-zones]]
 
 
