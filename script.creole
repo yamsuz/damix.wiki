@@ -110,10 +110,10 @@ php damix\script\damix.php -a [application] -e aclupdate
 
 
 === Acl: Useradd===
-Ce script permet de mettre à jour les droits dans la base de données / fichier en fonction du driver.
+Ce script permet de créer un utilisateur
 
 ```
-php damix\script\damix.php -a [application] -e useradd
+php damix\script\damix.php -a [application] -e useradd -u [login] -p [password]
 ```
 
 
